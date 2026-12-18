@@ -1,0 +1,11 @@
+{
+  "candidate": {
+    "repo": "demo/minimal-app",
+    "target": "main",
+    "pr": 42,
+    "base": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "head": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "tree": "cccccccccccccccccccccccccccccccccccccccc"
+  },
+  "profile": "workflow"
+}

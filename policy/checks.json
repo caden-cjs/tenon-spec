@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "docs": "文档入口与链接",
+    "plugin": "插件测试",
+    "contract": "共享能力契约",
+    "mock-e2e": "模拟宿主流程",
+    "regression": "缺陷行为回归"
+  },
+  "profiles": {
+    "docs": [
+      "docs"
+    ],
+    "plugin": [
+      "docs",
+      "plugin",
+      "contract"
+    ],
+    "workflow": [
+      "docs",
+      "contract",
+      "mock-e2e",
+      "regression"
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "candidate": {
+    "repo": "demo/minimal-app",
+    "target": "main",
+    "pr": 42,
+    "base": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "head": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "tree": "cccccccccccccccccccccccccccccccccccccccc"
+  },
+  "author": "demo-author",
+  "review": {
+    "actor": "demo-independent-review",
+    "candidate": {
+      "repo": "demo/minimal-app",
+      "target": "main",
+      "pr": 42,
+      "base": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "head": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "tree": "cccccccccccccccccccccccccccccccccccccccc"
+    }
+  },
+  "checks": [
+    {
+      "id": "docs",
+      "status": "passed",
+      "exit_code": 0,
+      "run": "synthetic-1",
+      "evidence": "fixture-1",
+      "candidate": {
+        "repo": "demo/minimal-app",
+        "target": "main",
+        "pr": 42,
+        "base": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "head": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "tree": "cccccccccccccccccccccccccccccccccccccccc"
+      }
+    },
+    {
+      "id": "contract",
+      "status": "passed",
+      "exit_code": 0,
+      "run": "synthetic-2",
+      "evidence": "fixture-2",
+      "candidate": {
+        "repo": "demo/minimal-app",
+        "target": "main",
+        "pr": 42,
+        "base": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "head": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "tree": "cccccccccccccccccccccccccccccccccccccccc"
+      }
+    },
+    {
+      "id": "mock-e2e",
+      "status": "passed",
+      "exit_code": 0,
+      "run": "synthetic-3",
+      "evidence": "fixture-3",
+      "candidate": {
+        "repo": "demo/minimal-app",
+        "target": "main",
+        "pr": 42,
+        "base": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "head": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "tree": "cccccccccccccccccccccccccccccccccccccccc"
+      }
+    },
+    {
+      "id": "regression",
+      "status": "passed",
+      "exit_code": 0,
+      "run": "synthetic-4",
+      "evidence": "fixture-4",
+      "candidate": {
+        "repo": "demo/minimal-app",
+        "target": "main",
+        "pr": 42,
+        "base": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "head": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "tree": "cccccccccccccccccccccccccccccccccccccccc"
+      }
+    }
+  ],
+  "not_run": [
+    "plugin"
+  ]
+}
